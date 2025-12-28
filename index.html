@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BooksLibrary</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="navbar">
+        <h1>BooksLibrary</h1>
+    </div>
+
+<div class="container">
+    <div class="book-container">
+        <h2>Psychology of Money</h2>
+         <h5>Morgon Housel</h5>
+         <p>Not all thought leaders distinguish between saving and investing: In The Success Principles, Jack Canfield suggests maximizing your savings by investing them. But by Housel’s definition, investing isn’t the same as saving: You can’t rely on your investments because you could lose them at any moment.
+
+To ensure you save money, Housel recommends, stop caring about others' opinions. Housel argues we overspend because we care too much about others’ opinions of us. Once you exceed the level of spending needed to purchase luxurious basics, he contends, you’re no longer spending for yourself: You’re now spending to prove to others how much money you have.</p>
+
+<button onclick="delbook(event)">Delete</button>
+
+    </div>
+    
+</div>
+
+
+<div class="pop-overlay "></div>
+<div class="popup-box">
+    <h2>Add Book</h2>
+    <form>
+        <input type="text" placeholder="Book Title" id="book-title">
+        <input type="text" placeholder="Book Author" id="book-author">
+        <textarea placeholder="Short Description" id="book-description"></textarea>
+<button id="addbook">ADD</button>
+<button id="cancelbook">CANCEL</button>
+    </form>
+</div>
+
+
+
+
+<button class="add-button" id="add-popup-button">+</button>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
